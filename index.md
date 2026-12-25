@@ -1,3 +1,3 @@
 ---
-redirect_to: https://2026.rubyunconf.eu
+redirect_to: https://2027.rubyunconf.eu
 ---
